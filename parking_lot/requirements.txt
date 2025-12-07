@@ -1,0 +1,12 @@
+Functional Requirements:
+1. Vehicle Types: Motorcycle, Car, Bus, Truck
+2. Parking Spots: Small, Medium, Large, Extra Large
+3. Parking Lot:
+    - Parking Lot has multiple floors
+    - Each floor has multiple parking spots
+    - Parking spots are of different sizes
+    - Parking spots are of different types
+    - Parking spots are of different prices
+    - Parking spots are of different availability
+    - Parking spots are of different occupancy
+    - Parking spots are of different occupancy

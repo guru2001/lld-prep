@@ -1,0 +1,8 @@
+Functional Requirements:
+1. There should be a logger that can be used to log messages to a file, console, or database.
+2. The logger should be able to log messages at different levels: DEBUG, INFO, WARNING, ERROR, and FATAL.
+3. Logger should also be able to do it async. 
+
+Non Functional Requirements:
+1. Logger should also be able to do it in a thread safe manner.
+2. Locking during appending should be done in a thread safe manner.

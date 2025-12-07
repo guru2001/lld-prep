@@ -1,0 +1,32 @@
+[2025-10-21 13:58:16] [INFO] Thread 0 -> message 0
+[2025-10-21 13:58:16] [INFO] Thread 0 -> message 1
+[2025-10-21 13:58:16] [INFO] Thread 0 -> message 2
+[2025-10-21 13:58:16] [INFO] Thread 0 -> message 3
+[2025-10-21 13:58:16] [INFO] Thread 0 -> message 4
+[2025-10-21 13:58:16] [INFO] Thread 1 -> message 0
+[2025-10-21 13:58:16] [INFO] Thread 1 -> message 1
+[2025-10-21 13:58:16] [INFO] Thread 1 -> message 2
+[2025-10-21 13:58:16] [INFO] Thread 1 -> message 3
+[2025-10-21 13:58:16] [INFO] Thread 1 -> message 4
+[2025-10-21 13:58:16] [INFO] Thread 2 -> message 0
+[2025-10-21 13:58:16] [INFO] Thread 2 -> message 1
+[2025-10-21 13:58:16] [INFO] Thread 2 -> message 2
+[2025-10-21 13:58:16] [INFO] Thread 2 -> message 3
+[2025-10-21 13:58:16] [INFO] Thread 2 -> message 4
+[2025-10-21 13:58:16] [FATAL] Main thread finished logging.
+[2025-10-21 13:58:26] [INFO] Thread 0 -> message 0
+[2025-10-21 13:58:26] [INFO] Thread 0 -> message 1
+[2025-10-21 13:58:26] [INFO] Thread 0 -> message 2
+[2025-10-21 13:58:26] [INFO] Thread 0 -> message 3
+[2025-10-21 13:58:26] [INFO] Thread 0 -> message 4
+[2025-10-21 13:58:26] [INFO] Thread 1 -> message 0
+[2025-10-21 13:58:26] [INFO] Thread 1 -> message 1
+[2025-10-21 13:58:26] [INFO] Thread 1 -> message 2
+[2025-10-21 13:58:26] [INFO] Thread 1 -> message 3
+[2025-10-21 13:58:26] [INFO] Thread 1 -> message 4
+[2025-10-21 13:58:26] [INFO] Thread 2 -> message 0
+[2025-10-21 13:58:26] [INFO] Thread 2 -> message 1
+[2025-10-21 13:58:26] [INFO] Thread 2 -> message 2
+[2025-10-21 13:58:26] [INFO] Thread 2 -> message 3
+[2025-10-21 13:58:26] [INFO] Thread 2 -> message 4
+[2025-10-21 13:58:26] [FATAL] Main thread finished logging.

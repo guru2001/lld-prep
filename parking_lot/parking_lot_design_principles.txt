@@ -1,0 +1,66 @@
+Design Patterns and SOLID Principles in Parking Lot System
+
+============================
+DESIGN PATTERNS USED
+============================
+
+1. Strategy Pattern
+   - Where: ParkingStrategy, BestFitStrategy
+   - Why: Allows pluggable algorithms for finding parking spots.
+   - Benefit: Extensible and open for future strategies like NearestAvailableStrategy or VIPStrategy.
+
+2. Factory Pattern
+   - Where: In ParkingLot.__init__
+   - Why: Centralized object creation of Floor and Spot instances.
+   - Benefit: Clean separation of setup logic.
+
+3. Singleton Pattern (Optional)
+   - Why: ParkingLot could be a singleton in real systems (one global instance).
+
+4. Template Method Pattern (Potential)
+   - Where: ParkingLot.park_vehicle() workflow.
+   - Why: The method follows a consistent sequence (find -> lock -> occupy -> ticket -> release).
+
+5. Data Transfer Object (DTO)
+   - Where: Ticket, Vehicle
+   - Why: Used to transport data between layers cleanly.
+
+6. Decorator / Composition
+   - Where: Locking mechanism on each Floor.
+   - Why: Adds concurrency control behavior without altering main business logic.
+
+
+============================
+SOLID PRINCIPLES USED
+============================
+
+S — Single Responsibility Principle
+   - Each class has a single focused responsibility:
+     - Spot → manages state of a parking spot
+     - Floor → manages collection of spots
+     - ParkingLot → orchestrates parking/unparking
+     - FeeCalculator → computes parking fee
+     - ParkingStrategy → defines allocation logic
+
+O — Open/Closed Principle
+   - System is open for extension but closed for modification.
+   - New strategies or pricing models can be added without modifying existing code.
+
+L — Liskov Substitution Principle
+   - Any subclass of ParkingStrategy can replace the base class seamlessly.
+
+I — Interface Segregation Principle
+   - Classes only depend on methods relevant to their roles (e.g., strategy only defines one method).
+
+D — Dependency Inversion Principle
+   - ParkingLot depends on abstraction (ParkingStrategy) instead of concrete implementations.
+
+
+============================
+OTHER QUALITIES
+============================
+- Concurrency handled with per-floor locks
+- Scalable (add more floors or spot types easily)
+- Extensible (add new vehicle types or pricing rules)
+- Maintainable (low coupling, high cohesion)
+- Testable (each class is independently testable)
